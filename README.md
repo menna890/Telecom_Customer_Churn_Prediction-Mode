@@ -11,6 +11,8 @@
 
 Customer churn is one of the biggest challenges in the telecom industry. This end-to-end Machine Learning project aims to predict which customers are at high risk of leaving the network, allowing the business to take proactive retention measures.
 
+🔗 **[Download Project Assets, Data & Power BI Dashboard Here](https://alexuuni-my.sharepoint.com/:u:/g/personal/cds_mennaelsayed24613_alexu_edu_eg/IQDKdAbHkMZzRJqyub1OkYUwAeA9AsBRPDOHdZKx0y5xgW4?e=6w1v57)**
+
 Beyond simply building a predictive model, this project focuses on **Business ROI (Return on Investment)** by optimizing decision thresholds to maximize **Recall and F1-Score**, ensuring the retention budget is spent efficiently.
 
 **🎯 Final Model Performance:**
